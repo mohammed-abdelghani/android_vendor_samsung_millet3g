@@ -134,7 +134,7 @@ Android extract-utils for the generation flow; Samsung for the proprietary binar
 ## حالة المشروع ونطاق التحقق
 
 - تم التحقق في هذا المستودع: وجود ملفات makefiles المولّدة؛ ويحتوي `proprietary/` على الـ blobs المستوردة من upstream `lineage-17.1` ‏(`libsec-ril.so`).
-- لم يتم التحقق من: سلوك هذه الـ blobs على الجهاز تحت Evolution X (‏أندرويد 10)؛ فقد ثبّتها upstream لـ lineage-17.1. يُنصح بإعادة الاستخراج من firmware ستوك لـ SM-T331 لتأكيد البصمات. لم يُوصَل عتاد.
+- لم يتم التحقق من: سلوك هذه الـ blobs على الجهاز تحت الروم المستهدف (‏أندرويد 10)؛ فقد ثبّتها upstream لـ lineage-17.1. يُنصح بإعادة الاستخراج من firmware ستوك لـ SM-T331 لتأكيد البصمات. لم يُوصَل عتاد.
 
 ## المزايا
 
