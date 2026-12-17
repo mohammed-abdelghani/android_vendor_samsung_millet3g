@@ -5,7 +5,7 @@
 <a id="english"></a>
 ## English
 
-Generated vendor partition tree for `millet3g` (Samsung Galaxy Tab 4 8.0 Wi-Fi).
+Generated vendor partition tree for `millet3g` (Samsung Galaxy Tab 4 8.0 3G).
 
 [العربية](#arabic)
 
@@ -46,7 +46,7 @@ flowchart LR
 
 | Device (codename / model) | SoC | Architecture | DTS file (kernel repo) | defconfig (kernel repo) | UART / console | Storage | Build verified | Runtime verified | Hardware status |
 | ------------------------- | --- | ------------ | ---------------------- | ----------------------- | -------------- | ------- | -------------- | ---------------- | --------------- |
-| millet3g / SM-T330 (Tab 4 8.0 Wi-Fi) | Qualcomm MSM8226 (Snapdragon 400) | ARM | `arch/arm/boot/dts/msm8226/msm8226-sec-millet3geur-r00.dts` | `arch/arm/configs/evolution_millet3g_defconfig` | Not documented | eMMC | No | No | Not tested |
+| millet3g / SM-T331 (Tab 4 8.0 3G) | Qualcomm MSM8226 (Snapdragon 400) | ARM | `arch/arm/boot/dts/msm8226/msm8226-sec-millet3geur-r02.dts` | `arch/arm/configs/evolution_millet3g_defconfig` | Not documented | eMMC | No | No | Not tested |
 
 ## Getting started
 
@@ -114,7 +114,7 @@ Evolution X extract-utils for the generation flow; Samsung for the proprietary b
 
 ## العربية
 
-شجرة partition المورد المولّدة لـ `millet3g` (‏Samsung Galaxy Tab 4 8.0 Wi-Fi‏).
+شجرة partition المورد المولّدة لـ `millet3g` (‏Samsung Galaxy Tab 4 8.0 3G‏).
 
 [English](#english)
 
@@ -155,7 +155,7 @@ Evolution X extract-utils for the generation flow; Samsung for the proprietary b
 
 | الجهاز (الاسم الرمزي / الطراز) | المعالج | المعمارية | ملف DTS (مستودع النواة) | defconfig (مستودع النواة) | UART / وحدة التحكم | التخزين | التحقق من البناء | التحقق من التشغيل | حالة العتاد الفعلي |
 | ----------------------------- | ------ | --------- | ---------------------- | ------------------------ | ------------------ | ------- | ---------------- | ----------------- | ----------------- |
-| millet3g / SM-T330 (‏Tab 4 8.0 Wi-Fi) | Qualcomm MSM8226 (Snapdragon 400) | ARM | `arch/arm/boot/dts/msm8226/msm8226-sec-millet3geur-r00.dts` | `arch/arm/configs/evolution_millet3g_defconfig` | غير موثّق | eMMC | لا | لا | لم يُختبر |
+| millet3g / SM-T331 (‏Tab 4 8.0 3G) | Qualcomm MSM8226 (Snapdragon 400) | ARM | `arch/arm/boot/dts/msm8226/msm8226-sec-millet3geur-r02.dts` | `arch/arm/configs/evolution_millet3g_defconfig` | غير موثّق | eMMC | لا | لا | لم يُختبر |
 
 ## البدء السريع
 
